@@ -1,0 +1,10 @@
+[gd_resource type="GradientTexture2D" format=3 uid="uid://c6cg6cw3gdj10"]
+
+[sub_resource type="Gradient" id="Gradient_7mycd"]
+interpolation_mode = 2
+colors = PackedColorArray(0.32941177, 0.26666668, 0.023529412, 0.60784316, 0.44313726, 0.33333334, 0.08235294, 0.58431375)
+metadata/_yhde_id = "70f89d31-5e7a-45c2-bc51-574f3ab4012f"
+
+[resource]
+gradient = SubResource("Gradient_7mycd")
+metadata/_yhde_id = "4e8d257f-8f22-4ce6-9316-3995ed8381c3"
